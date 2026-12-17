@@ -1,5 +1,9 @@
 # GitHub Actions Supply-Chain Security & Runner Cost Auditor (`flyinghippo/actions-cicd-security-cost-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp).
+
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Claude Code, Cursor, and DevSecOps engineers. Parses `.github/workflows/*.yml` locally with `js-yaml` (zero repo credentials needed) to catch unpinned mutable Action tags, `pull_request_target` script injections, `write-all` token scopes, and `10x` macOS runner minute burn.
 
 - **Free Browser & Developer Hub**: [Compliance & Security Hub](https://tryouraitools.com/kit/)
