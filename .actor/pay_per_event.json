@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "supply-chain-pinning-audit": {
+      "eventTitle": "Action Commit-SHA Pinning Audit",
+      "eventDescription": "Checks all job steps uses: entries for mutable @tag/@branch vs 40-char immutable commit SHA pins.",
+      "eventPriceUsd": 0.004
+    },
+    "security-injection-scan": {
+      "eventTitle": "Trigger Injection & Least-Privilege Permissions Scan",
+      "eventDescription": "Audits pull_request_target checkout risks, write-all GITHUB_TOKEN scopes, and untrusted ${{ github.event... }} interpolation.",
+      "eventPriceUsd": 0.005
+    },
+    "runner-cost-projection": {
+      "eventTitle": "Monthly Runner Minute & macOS Multiplier Estimate",
+      "eventDescription": "Projects monthly Ubuntu ($0.008/min), Windows ($0.016/min), and macOS ($0.08/min) spend and missing concurrency cancellations.",
+      "eventPriceUsd": 0.003
+    }
+  }
+}

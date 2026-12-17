@@ -1,0 +1,48 @@
+{
+  "title": "GitHub Actions Security & Cost Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Select audit mode or batch_all for full supply-chain + runner cost check.",
+      "enum": ["supply-chain-pinning", "injection-permissions", "runner-cost", "batch_all"],
+      "default": "batch_all"
+    },
+    "workflowYaml": {
+      "title": "GitHub Actions Workflow YAML",
+      "type": "string",
+      "editor": "textarea",
+      "description": "Paste .github/workflows/*.yml YAML text (zero repo credentials required).",
+      "prefill": "name: CI\non: push\njobs:\n  build:\n    runs-on: macos-latest\n    steps:\n      - uses: actions/checkout@v4"
+    },
+    "monthlyRuns": {
+      "title": "Estimated Monthly Runs",
+      "type": "integer",
+      "editor": "number",
+      "description": "Estimated workflow triggers per month for runner minute spend projection.",
+      "minimum": 1,
+      "maximum": 100000,
+      "default": 200
+    },
+    "avgMinutesPerJob": {
+      "title": "Average Minutes Per Job",
+      "type": "number",
+      "editor": "number",
+      "description": "Estimated average duration per job run in minutes.",
+      "minimum": 1,
+      "maximum": 360,
+      "default": 6
+    },
+    "strictShaPinning": {
+      "title": "Require 40-Char Commit SHA Pinning",
+      "type": "boolean",
+      "editor": "checkbox",
+      "description": "Flag mutable @v4/@main tags on third-party uses: references.",
+      "default": true
+    }
+  },
+  "required": ["workflowYaml"]
+}

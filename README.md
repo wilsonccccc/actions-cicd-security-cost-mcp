@@ -1,0 +1,42 @@
+# GitHub Actions Supply-Chain Security & Runner Cost Auditor (`flyinghippo/actions-cicd-security-cost-mcp`)
+
+Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Claude Code, Cursor, and DevSecOps engineers. Parses `.github/workflows/*.yml` locally with `js-yaml` (zero repo credentials needed) to catch unpinned mutable Action tags, `pull_request_target` script injections, `write-all` token scopes, and `10x` macOS runner minute burn.
+
+## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "actions-cicd-security-cost-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.apify.com/?actors=flyinghippo/actions-cicd-security-cost-mcp"]
+    }
+  }
+}
+```
+
+Or run locally via stdio without cloud dependencies:
+
+```bash
+node src/main.mjs --mcp-stdio
+```
+
+## Pay-Per-Event Pricing & MCP Tools
+
+| Tool / PPE Event | Price (USD) | Deterministic Function |
+|---|---|---|
+| `actor-start` | `$0.0005` | Actor startup / MCP initialization |
+| `supply-chain-pinning-audit` | `$0.004` | Flags mutable `@v4`/`@main` tags vs 40-char commit SHA pins on third-party `uses:` steps |
+| `security-injection-scan` | `$0.005` | Detects `pull_request_target` fork checkouts, `write-all` permissions, and `${{ github.event... }}` shell injections |
+| `runner-cost-projection` | `$0.003` | Estimates monthly Ubuntu (`$0.008/min`), Windows (`$0.016/min`), and macOS (`$0.08/min`) spend + concurrency savings |
+
+## Team Guardrails & Offline Kits
+
+Upgrade team prompt-cache & DevSecOps security via our $49 Guardrail Kit / $99 Enterprise MCP Security Kit at:
+- https://tryouraitools.com/kit/
+
+## Local Verification
+
+```bash
+npm test
+```

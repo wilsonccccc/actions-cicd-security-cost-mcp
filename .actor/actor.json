@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "actions-cicd-security-cost-mcp",
+  "title": "GitHub Actions Supply-Chain Security & Runner Cost Auditor (MCP Server)",
+  "description": "Zero-Playwright Pay-Per-Event & MCP-ready B2B auditor for Claude Code, Cursor, and CI pipelines: audits GitHub Actions YAML for unpinned mutable tags (@v4 vs 40-char commit SHA), pull_request_target script injection, write-all permissions, and monthly Ubuntu/macOS runner minute burn.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "CI/CD Security & Cost Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "unpinnedActionsCount", "criticalFindingsCount", "estimatedMonthlyUsd", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

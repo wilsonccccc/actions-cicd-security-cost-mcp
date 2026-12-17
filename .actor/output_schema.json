@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "CI/CD Security & Cost Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
