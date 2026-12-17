@@ -2,6 +2,9 @@
 
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Claude Code, Cursor, and DevSecOps engineers. Parses `.github/workflows/*.yml` locally with `js-yaml` (zero repo credentials needed) to catch unpinned mutable Action tags, `pull_request_target` script injections, `write-all` token scopes, and `10x` macOS runner minute burn.
 
+- **Free Browser & Developer Hub**: [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Offline Pro Kits (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
 ```json
