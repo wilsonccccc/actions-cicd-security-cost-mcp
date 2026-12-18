@@ -2,6 +2,8 @@
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-actions-cicd-security-cost-mcp-d22a2a70/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-actions-cicd-security-cost-mcp-d22a2a70)
+
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp](https://glama.ai/mcp/servers/xiaomo945/actions-cicd-security-cost-mcp).
 
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Claude Code, Cursor, and DevSecOps engineers. Parses `.github/workflows/*.yml` locally with `js-yaml` (zero repo credentials needed) to catch unpinned mutable Action tags, `pull_request_target` script injections, `write-all` token scopes, and `10x` macOS runner minute burn.
